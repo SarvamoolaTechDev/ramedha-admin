@@ -290,7 +290,7 @@ export default function Documents() {
         <div style={{ display: 'flex', gap: 8 }}>
           <button className="btn btn-ghost" onClick={() => setActiveForm(activeForm === 'url' ? null : 'url')}>🔗 Ingest URL</button>
           <button className="btn btn-primary" onClick={() => setActiveForm(activeForm === 'file' ? null : 'file')}>↑ Upload File</button>
-          <button className="btn btn-ghost" onClick={() => { const base = process.env.REACT_APP_API_URL || 'http://localhost:8080'; const token = localStorage.getItem('sutradhar_token'); const url = `${base}/documents/export${filterScripture ? '?scripture=' + filterScripture : ''}`; fetch(url, { headers: { Authorization: 'Bearer ' + token } }).then(r => r.blob()).then(b => { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'sutradhar_documents.csv'; a.click(); }); }}>⬇ Export CSV</button>
+          <button className="btn btn-ghost" onClick={() => { const base = process.env.REACT_APP_API_URL || 'http://localhost:8080'; const token = localStorage.getItem('ramedha_token'); const url = `${base}/documents/export${filterScripture ? '?scripture=' + filterScripture : ''}`; fetch(url, { headers: { Authorization: 'Bearer ' + token } }).then(r => r.blob()).then(b => { const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = 'ramedha_documents.csv'; a.click(); }); }}>⬇ Export CSV</button>
         </div>
       </div>
 

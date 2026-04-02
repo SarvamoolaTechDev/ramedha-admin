@@ -15,7 +15,7 @@ export default function Login() {
     setError('');
     try {
       const res = await authAPI.login(username, password);
-      localStorage.setItem('sutradhar_token', res.data.access_token);
+      localStorage.setItem('ramedha_token', res.data.access_token);
       navigate('/');
     } catch (err) {
       setError(err.response?.data?.detail || 'Invalid credentials');
@@ -31,7 +31,7 @@ export default function Login() {
         {/* Logo */}
         <div style={styles.logoArea}>
           <div style={styles.logoMark}>सू</div>
-          <h1 style={styles.title}>Sutradhar</h1>
+          <h1 style={styles.title}>Ramedha</h1>
           <p style={styles.subtitle}>Admin Portal</p>
         </div>
 
@@ -77,7 +77,7 @@ export default function Login() {
         </form>
 
         <p style={styles.footer}>
-          Sutradhar — Multilingual AI Storyteller
+          Ramedha — Multilingual AI Storyteller
         </p>
       </div>
     </div>

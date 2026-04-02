@@ -27,18 +27,18 @@ const PAGE_SUBTITLES = {
 
 export default function Dashboard() {
   const [activeTab, setActiveTab] = useState('Documents');
-  const [theme,     setTheme]     = useState(() => localStorage.getItem('sutradhar_theme') || 'dark');
+  const [theme,     setTheme]     = useState(() => localStorage.getItem('ramedha_theme') || 'dark');
   const navigate = useNavigate();
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme);
-    localStorage.setItem('sutradhar_theme', theme);
+    localStorage.setItem('ramedha_theme', theme);
   }, [theme]);
 
   const toggleTheme = () => setTheme(t => t === 'dark' ? 'light' : 'dark');
 
   const handleLogout = () => {
-    localStorage.removeItem('sutradhar_token');
+    localStorage.removeItem('ramedha_token');
     navigate('/login');
   };
 
@@ -48,7 +48,7 @@ export default function Dashboard() {
         <div style={styles.sidebarTop}>
           <div style={styles.logoMark}>सू</div>
           <div style={styles.logoText}>
-            <span style={styles.logoName}>Sutradhar</span>
+            <span style={styles.logoName}>Ramedha</span>
             <span style={styles.logoRole}>Admin Portal</span>
           </div>
         </div>

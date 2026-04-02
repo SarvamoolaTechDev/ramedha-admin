@@ -5,7 +5,7 @@ import Dashboard from './pages/Dashboard';
 import './App.css';
 
 function PrivateRoute({ children }) {
-  const token = localStorage.getItem('sutradhar_token');
+  const token = localStorage.getItem('ramedha_token');
   return token ? children : <Navigate to="/login" replace />;
 }
 
